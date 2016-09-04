@@ -7,9 +7,9 @@ So you've gotten to GCL3+ and you are wondering how to best prepare for the chal
 * Minerals, and why you'll never have enough
 * Choose your rooms wisely
 
-## Minerals, and why you'll never have enough
+## Minerals, and why you'll never have enough ![labs working](https://github.com/bonzaiferroni/screepswiki/blob/master/gifs/s29-labs.gif) 
 
-![labs working](https://github.com/bonzaiferroni/screepswiki/blob/master/gifs/s29-labs.gif) Up until now, your rate of progress has been mostly influenced by how quickly you can bring in energy. That will remain important, but once you have a complete assortment of minerals you'll have a new opportunity to speed up your progress: boosting your upgraders with XGH2O. This compound gives you a +100% boost to upgrading points, thereby doubling your rate of gaining RCLs and GCLs. If you've been putting off your mineral-mining and compound-production code, you'll end up at a disadvantage compared to your neighbors who started earlier.
+Up until now, your rate of progress has been mostly influenced by how quickly you can bring in energy. That will remain important, but once you have a complete assortment of minerals you'll have a new opportunity to speed up your progress: boosting your upgraders with XGH2O. This compound gives you a +100% boost to upgrading points, thereby doubling your rate of gaining RCLs and GCLs. If you've been putting off your mineral-mining and compound-production code, you'll end up at a disadvantage compared to your neighbors who started earlier.
 
 Getting enough of each mineral type and producing enough for each of your rooms will be a challenge, but one that you can meet with a few prerequisites. The most critical piece to think about early-on is how you choose your rooms.
 
