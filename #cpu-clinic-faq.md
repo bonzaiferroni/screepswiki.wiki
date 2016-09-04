@@ -5,7 +5,7 @@ _Please FIND_SEAT and wait for your name to be called_
 * [Placebos](#placebos) - Things that might may seem to be an optimization (but generally aren’t)
 * [Common ailments](#common-ailments) - Common sources of CPU issues
 * [Self-diagnosis](#self-diagnosis) - Questions to ask yourself before a group-diagnosis
-* [How to ask for help](#how-to-ask-for-help] - Key steps to take to improve quality of feedback you receive in channel.
+* [How to ask for help](#how-to-ask-for-help) - Key steps to take to improve quality of feedback you receive in channel.
 
 ## Placebos
 * Caching data retrieved by a Room.find()call is an unnecessary task as the function’s base code already performs this optimization on your behalf. Filters will not be cached, but the basic data provided pre-filtration will be cached.
