@@ -2,7 +2,7 @@
 _Please FIND_SEAT and wait for your name to be called_
 
 ## Contents
-* Placebos - Things that might may seem to be an optimization (but generally aren’t)
+* [Placebos](#placebos) - Things that might may seem to be an optimization (but generally aren’t)
 * Common ailments - Common sources of CPU issues
 * Self-diagnosis - Questions to ask yourself before a group-diagnosis
 * How to ask for help - Key steps to take to improve quality of feedback you receive in channel.
