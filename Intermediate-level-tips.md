@@ -44,6 +44,12 @@ The next big logistics challenge will be optimizing your terminal network. You'v
 * **Reduce the number transfers needed** - To make a single compound of XGH2O, you'll need 11 ingredients (including both raw minerals and the precursor compounds you make). The more reactions you can do in a single room, the fewer transfers you can get away with.
 * **Don't send energy for power processing** - If you are processing power, it is much better to send the power to a room with surplus energy than energy to a room with surplus power.
 
+## Trading with other players
+
+![market](https://github.com/bonzaiferroni/screepswiki/blob/master/gifs/s09-market.gif)
+
+A great way to fill in the gaps of your mineral network is trade with other players. Almost certainly there is someone out there with something you need that also needs something you have. Prior to the release of the built-in trading market, we did this on the #trading channel in the screeps slack network. Check back after we've all had some time to get familiar with this new feature, as I'm sure it will play a central-role in player trading.
+
 ## Defending your rooms
 
 Within a novice area, well-supplied towers are usually more than enough to keep your rooms safe. Towers will continue to be important, but more important will be an active creep defense.
