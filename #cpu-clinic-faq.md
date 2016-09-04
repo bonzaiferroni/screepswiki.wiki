@@ -40,13 +40,12 @@ _Please FIND_SEAT and wait for your name to be called_
 * Output from Game.profiler.print(25) if using screeps-profiler
 * Only share as much code as you feel comfortable sharing, we might be able to find potential leads just through asking questions
 
-        require( 'AuxRoom' );
-	require( '_SysSettings' );
-
-	var dd    = require( '_SysMemory' );
-	var ControllerCreep = require( 'ControllerCreep' );
-	module.exports.loop = function () {
-	    var pSysMemory = new dd();
-	    var pControllerCreep = new ControllerCreep();
-	    pSysMemory._unloadMemory();
-	};
+    require( 'AuxRoom' );
+    require( '_SysSettings' );
+    var dd    = require( '_SysMemory' );
+    var ControllerCreep = require( 'ControllerCreep' );
+    module.exports.loop = function () {
+        var pSysMemory = new dd();
+        var pControllerCreep = new ControllerCreep();
+        pSysMemory._unloadMemory();
+    };
