@@ -44,7 +44,7 @@ Of course, shuffle rooms only as your energy income will support it. It is possi
 The next big logistics challenge will be optimizing your terminal network. You've probably already started sending energy to growing rooms and minerals to make compounds. Of course, all these transfers come at a cost. The good news is that you can reduce these transfer costs significantly by following a few rules:
 
 * **Prioritize transfers to closer rooms** - Let's say you have two sources of H. Each source should be the primary supplier for the rooms that are closest. 
-* **Reduce the number transfers needed** - To make a single compound of XGH2O, you'll need 11 ingredients (including both raw minerals and the precursor compounds you make). The more reactions you can do in a single room, the fewer transfers you can get away with.
+* **Reduce the number transfers needed** - To make a single compound of XGH2O, you'll need 8 raw minerals which will be used for 6 intermediate compounds. The more reactions you can do in a single room, the fewer transfers you can get away with.
 * **Don't send energy for power processing** - If you are processing power, it is much better to send the power to a room with surplus energy than energy to a room with surplus power.
 
 ## Trading with other players
