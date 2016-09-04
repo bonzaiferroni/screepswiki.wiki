@@ -17,5 +17,8 @@ Getting enough of each mineral type and producing enough for each of your rooms 
 
 ## Choose your rooms wisely
 
-Creating a compound of XGH2O requires one of each mineral and 2 H. By the time you have 7 rooms (one for each mineral type) it should be possible to make it if you chose your rooms wisely. You may be able to do this sooner by harvesting the minerals from Source Keeper rooms. 
+Creating a compound of XGH2O requires one of each mineral and 2 H. By the time you have 7 rooms (one for each mineral type) it should be possible to make it if you chose your rooms wisely. You may be able to do this sooner by harvesting the minerals from SK (Source Keeper) rooms, and SK rooms will be an important part of being able to produce enough for every room. As you gain new rooms, try to keep an even amount of each type. Although you'll be using twice as much H, those sources yield twice the amount. 
 
+![settlement diagram](https://github.com/bonzaiferroni/screepswiki/blob/master/diagrams/d00-roomChoice.png)
+
+The above image shows is an example of how you might settle around a group of SK rooms to get all the minerals needed with just 3 rooms. It is a bit rare to have this kind of diversity of minerals in one area, so you'll need to work with what you have available.
