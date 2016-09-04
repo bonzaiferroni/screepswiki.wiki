@@ -55,9 +55,9 @@ A great way to fill in the gaps of your mineral network is trade with other play
 
 ## Defending your rooms
 
-Within a novice area, well-supplied towers are usually more than enough to keep your rooms safe. Towers will continue to be important, but more important will be an active creep defense.
+Within a novice area, well-supplied towers are usually more than enough to keep your rooms safe. The possibility of boosted invaders will change that. Towers will continue to be important, but more important will be an active creep defense.
 
-It is possible for a single boosted healer-creep to outheal all six towers. You'll need to find an additional source of damage to protect your walls. Ramparts are widely used for this purpose.
+It is possible for a single boosted healer-creep to outheal all six towers. A well-boosted dismantler can remove 6m hitpoints (or more) from your walls over 1000 ticks. You'll need to find an additional source of damage to protect your walls. Ramparts are widely used for this purpose.
 
 ![rampart defense](https://github.com/bonzaiferroni/screepswiki/blob/master/diagrams/d01-rampartDefense.png)
 
