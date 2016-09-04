@@ -3,4 +3,4 @@ This is a place for the community to share tips for the game Screeps. Edit pages
 
 ## Guides
 * **[#cpu-clinic FAQ](https://github.com/bonzaiferroni/screepswiki/wiki/%23cpu-clinic-faq)** - General info about saving CPU and an outline for getting help on the [slack channel](http://chat.screeps.com/) #cpu-clinic.
-* Intermediate-level tips - So you've gotten to GCL3+ and you are wondering how to best prepare for the challenges that come with the next stage of the game. Look here.
+* [Intermediate-level tips](https://github.com/bonzaiferroni/screepswiki/wiki/Intermediate-level-tips) - So you've gotten to GCL3+ and you are wondering how to best prepare for the challenges that come with the next stage of the game. Look here.
