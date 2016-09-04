@@ -28,9 +28,13 @@ The above image shows is an example of how you might settle around a group of SK
 
 ## Reshuffle your rooms
 
+![controller unclaim](https://github.com/bonzaiferroni/screepswiki/blob/master/gifs/s08-unclaim.gif)
+
 When you first started picking which rooms to claim, you probably decided based on how many sources were available in each room and surrounding rooms. This is still important, but as you'll find out, mineral choice is just as important. You might also wish to have a better access to SK rooms. You may see preferable settlement pattern in your area of control. Don't be afraid to unclaim controllers as necessary in order to achieve that pattern. 
 
-Of course, do it only as your energy income will support it. It is possible to support multiple growing rooms from just a few fully-mined SK rooms. If you see that you have a way to go before your next GCL increase and you only have one room that is pre-RCL8, that is the perfect time to do a reshuffle. The silver lining is that you'll have an increased-cap for getting those precious controller upgrade points. This is a great way to speed things along if balanced correctly.
+It might break your heart to unclaim an RCL8 controller, but don't let that stop you! A room that isn't ideally placed will just be a burden as time goes on.
+
+Of course, shuffle rooms only as your energy income will support it. It is possible to support multiple growing rooms from just a few fully-mined SK rooms. If you see that you have a way to go before your next GCL increase and you only have one room that is pre-RCL8, that is the perfect time to do a reshuffle. The silver lining is that you'll have an increased-cap for getting those precious controller upgrade points. This is a great way to speed things along if balanced correctly.
 
 ## Optimize your terminal-network
 
@@ -39,3 +43,7 @@ The next big logistics challenge will be optimizing your terminal network. You'v
 * **Prioritize transfers to closer rooms** - Let's say you have two sources of H. Each source should be the primary supplier for the rooms that are closest. 
 * **Reduce the number transfers needed** - To make a single compound of XGH2O, you'll need 11 ingredients (including both raw minerals and the precursor compounds you make). The more reactions you can do in a single room, the fewer transfers you can get away with.
 * **Don't send energy for power processing** - If you are processing power, it is much better to send the power to a room with surplus energy than energy to a room with surplus power.
+
+## Defending your rooms
+
+Within a novice area, well-supplied towers are usually more than enough to keep your rooms safe. Towers will continue to be important, but more important will be an active creep defense.
