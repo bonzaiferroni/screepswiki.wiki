@@ -6,12 +6,15 @@ So you've gotten to GCL3+ and you are wondering how to best prepare for the chal
 
 * Minerals, and why you'll never have enough
 * Choose your rooms wisely
+* Reshuffle your rooms
 
 ## Minerals, and why you'll never have enough 
 
 ![labs working](https://github.com/bonzaiferroni/screepswiki/blob/master/gifs/s29-labs.gif) 
 
 Up until now, your rate of progress has been mostly influenced by how quickly you can bring in energy. That will remain important, but once you have a complete assortment of minerals you'll have a new opportunity to speed up your progress: boosting your upgraders with XGH2O. This compound gives you a +100% boost to upgrading points, thereby doubling your rate of gaining RCLs and GCLs. If you've been putting off your mineral-mining and compound-production code, you'll end up at a disadvantage compared to your neighbors who started earlier.
+
+Of course, XGH2O isn't the only useful compound, you'll be making a wide assortment for combat purposes and other optimizations. But in peace time, XGH2O will probably end up being your most used compound.
 
 Getting enough of each mineral type and producing enough for each of your rooms will be a challenge, but one that you can meet with a few prerequisites. The most critical piece to think about early-on is how you choose your rooms.
 
@@ -22,3 +25,17 @@ Creating a compound of XGH2O requires one of each mineral and 2 H. By the time y
 ![settlement diagram](https://github.com/bonzaiferroni/screepswiki/blob/master/diagrams/d00-roomChoice.png)
 
 The above image shows is an example of how you might settle around a group of SK rooms to get all the minerals needed with just 3 rooms. It is a bit rare to have this kind of diversity of minerals in one area, so you'll need to work with what you have available.
+
+## Reshuffle your rooms
+
+When you first started picking which rooms to claim, you probably decided based on how many sources were available in each room and surrounding rooms. This is still important, but as you'll find out, mineral choice is just as important. You might also wish to have a better access to SK rooms. You may see preferable settlement pattern in your area of control. Don't be afraid to unclaim controllers as necessary in order to achieve that pattern. 
+
+Of course, do it only as your energy income will support it. It is possible to support multiple growing rooms from just a few fully-mined SK rooms. If you see that you have a way to go before your next GCL increase and you only have one room that is pre-RCL8, that is the perfect time to do a reshuffle. The silver lining is that you'll have an increased-cap for getting those precious controller upgrade points. This is a great way to speed things along if balanced correctly.
+
+## Optimize your terminal-network
+
+The next big logistics challenge will be optimizing your terminal network. You've probably already started sending energy to growing rooms and minerals to make compounds. Of course, all these transfers come at a cost. The good news is that you can reduce these transfer costs significantly by following a few rules:
+
+* **Prioritize transfers to closer rooms** - Let's say you have two sources of H. Each source should be the primary supplier for the rooms that are closest. 
+* **Reduce the number transfers needed** - To make a single compound of XGH2O, you'll need 11 ingredients (including both raw minerals and the precursor compounds you make). The more reactions you can do in a single room, the fewer transfers you can get away with.
+* **Don't send energy for power processing** - If you are processing power, it is much better to send the power to a room with surplus energy than energy to a room with surplus power.
