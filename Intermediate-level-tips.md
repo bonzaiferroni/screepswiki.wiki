@@ -47,3 +47,9 @@ The next big logistics challenge will be optimizing your terminal network. You'v
 ## Defending your rooms
 
 Within a novice area, well-supplied towers are usually more than enough to keep your rooms safe. Towers will continue to be important, but more important will be an active creep defense.
+
+It is possible for a single boosted healer-creep to outheal all six towers. You'll need to find an additional source of damage to protect your walls. Ramparts are widely used for this purpose.
+
+![rampart defense](https://github.com/bonzaiferroni/screepswiki/blob/master/diagrams/d01-rampartDefense.png)
+
+The above room shows one way to structure your walls so that there is a rampart within range of every possible attack position. Dealing with a creep attacking underneath one of those ramparts as well as the tower damage will take a very creative attacker. 
