@@ -4,9 +4,12 @@ So you've gotten to GCL3+ and you are wondering how to best prepare for the chal
 
 ## Contents
 
-* Minerals, and why you'll never have enough
-* Choose your rooms wisely
-* Reshuffle your rooms
+* [Minerals, and why you'll never have enough](#minerals--and-why-you-ll-never-have-enough)
+* [Choose your rooms wisely](#choose-your-rooms-wisely)
+* [Reshuffle your rooms](#reshuffle-your-rooms)
+* [Optimize your terminal-network](#optimize-your-terminal-network)
+* [Trading with other players](#trading-with-other-players)
+* [Defending your rooms](#defending-your-rooms)
 
 ## Minerals, and why you'll never have enough 
 
