@@ -1,5 +1,5 @@
 # Welcome to the CPU Clinic
-_Please FIND_SEAT and wait for your name to be called_
+_Please `FIND_SEAT` and wait for your name to be called_
 
 ## Contents
 * [Placebos](#placebos) - Things that might may seem to be an optimization (but generally aren’t)
@@ -10,13 +10,13 @@ _Please FIND_SEAT and wait for your name to be called_
 ## Placebos
 * Caching data retrieved by a `Room.find()` call is an unnecessary task as the function’s base code already performs this optimization on your behalf. Filters will not be cached, but the basic data provided pre-filtration will be cached.
 * Optimizing big chunks of code that you have no profiling data for - first profile, then optimize.
-* Before writing your own movement/path-caching function, try implementing your optimizations using optional parameters for Creep.moveTo(). When you write your own function, it can serve as a comparison benchmark. In many cases it will be difficult to improve upon the efficiency of Creep.moveTo().
+* Before writing your own movement/path-caching function, try implementing your optimizations using optional parameters for `Creep.moveTo()`. When you write your own function, it can serve as a comparison benchmark. In many cases it will be difficult to improve upon the efficiency of `Creep.moveTo()`.
 
 ## Common ailments
-* Excessive amounts of objects in Memory.  (e.g. storing dozens of RoomPosition objects can be very slow to parse.  Try a different more JSON-friendly data type) ((Such as?))
+* Excessive amounts of objects in `Memory`.  (e.g. storing dozens of `RoomPosition` objects can be very slow to parse.  Try a different more JSON-friendly data type) ((Such as?))
 * Excessive numbers of creeps (e.g. spawning 3 small creeps to do the same work as one large creep)
-* Filtering large collections (e.g., Game.creeps, room structures, etc.) unnecessarily
-* Repeated filtered finds in same tick (e.g. filtering FIND_STRUCTURES several times for different things)
+* Filtering large collections (e.g., `Game.creeps`, room structures, etc.) unnecessarily
+* Repeated filtered finds in same tick (e.g. filtering `FIND_STRUCTURES` several times for different things)
 * Repeating finds every tick for pathfinding needs (e.g. when you find a list of nearby points of interest to travel to and feed them to PathFinder).
 * This may be necessary for special purpose code like your attack code.
 * However outside of pure military attack it’s best to use this very sparingly.
