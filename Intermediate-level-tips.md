@@ -11,6 +11,11 @@ So you've gotten to GCL3+ and you are wondering how to best prepare for the chal
 
 ![labs working](https://github.com/bonzaiferroni/screepswiki/blob/master/gifs/s29-labs.gif)
 
-Up until now, your rate of progress has been mostly influenced by how quickly you can bring in energy. That will remain important, but once you have a complete assortment of minerals you'll have a new opportunity to speed up your progress: boosting your upgraders with XGH2O. 
+Up until now, your rate of progress has been mostly influenced by how quickly you can bring in energy. That will remain important, but once you have a complete assortment of minerals you'll have a new opportunity to speed up your progress: boosting your upgraders with XGH2O. This compound gives you a +100% boost to upgrading points, thereby doubling your rate of gaining RCLs and GCLs. If you've been putting off your mineral-mining and compound-production code, you'll end up at a disadvantage compared to your neighbors who started earlier.
 
-Having 7 rooms allows you to mine each mineral, but you may be able to do this before GCL7 by harvesting the minerals from Source Keeper rooms (
+Getting enough of each mineral type and producing enough for each of your rooms will be a challenge, but one that you can meet with a few prerequisites. The most critical piece to think about early-on is how you choose your rooms.
+
+## Choose your rooms wisely
+
+Creating a compound of XGH2O requires one of each mineral and 2 H. By the time you have 7 rooms (one for each mineral type) it should be possible to make it if you chose your rooms wisely. You may be able to do this sooner by harvesting the minerals from Source Keeper rooms. 
+
