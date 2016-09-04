@@ -43,6 +43,7 @@ _Please FIND_SEAT and wait for your name to be called_
 ```javascript
 require( 'AuxRoom' );
 require( '_SysSettings' );
+
 var dd    = require( '_SysMemory' );
 var ControllerCreep = require( 'ControllerCreep' );
 module.exports.loop = function () {
