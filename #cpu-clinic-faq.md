@@ -8,7 +8,7 @@ _Please FIND_SEAT and wait for your name to be called_
 * [How to ask for help](#how-to-ask-for-help-group-diagnosis) - Key steps to take to improve quality of feedback you receive in channel.
 
 ## Placebos
-* Caching data retrieved by a Room.find()call is an unnecessary task as the function’s base code already performs this optimization on your behalf. Filters will not be cached, but the basic data provided pre-filtration will be cached.
+* Caching data retrieved by a `Room.find()` call is an unnecessary task as the function’s base code already performs this optimization on your behalf. Filters will not be cached, but the basic data provided pre-filtration will be cached.
 * Optimizing big chunks of code that you have no profiling data for - first profile, then optimize.
 * Before writing your own movement/path-caching function, try implementing your optimizations using optional parameters for Creep.moveTo(). When you write your own function, it can serve as a comparison benchmark. In many cases it will be difficult to improve upon the efficiency of Creep.moveTo().
 
