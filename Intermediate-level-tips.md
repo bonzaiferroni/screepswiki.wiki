@@ -27,7 +27,7 @@ Creating a compound of XGH2O requires one of each mineral and 2 H. By the time y
 
 ![settlement diagram](https://github.com/bonzaiferroni/screepswiki/blob/master/diagrams/d00-roomChoice.png)
 
-The above image shows is an example of how you might settle around a group of SK rooms to get all the minerals needed with just 3 rooms. It is a bit rare to have this kind of diversity of minerals in one area, so you'll need to work with what you have available.
+The above image shows an example of how you might settle around a group of SK rooms to get all the minerals needed with just 3 rooms. It is a bit rare to have this kind of diversity of minerals in one area, so you'll need to work with what you have available.
 
 ## Reshuffle your rooms
 
