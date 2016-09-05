@@ -35,7 +35,7 @@ The above image shows an example of how you might settle around a group of SK ro
 
 ![controller unclaim](https://github.com/bonzaiferroni/screepswiki/blob/master/gifs/s08-unclaim.gif)
 
-When you first started picking which rooms to claim, you probably decided based on how many sources were available in each room and surrounding rooms. This is still important, but as you'll find out, mineral choice is just as important. You might also wish to have a better access to SK rooms. You may see preferable settlement pattern in your area of control. Don't be afraid to unclaim controllers as necessary in order to achieve that pattern. 
+When you first started picking which rooms to claim, you probably decided based on how many sources were available in each room and surrounding rooms. This is still important, but as you'll find out, mineral choice is just as important. You might also wish to have a better access to SK rooms. You may see a preferable settlement pattern in your area of control. Don't be afraid to unclaim controllers as necessary in order to achieve that pattern. 
 
 It might break your heart to unclaim an RCL8 controller, but don't let that stop you! A room that isn't ideally placed will just be a burden as time goes on.
 
@@ -63,4 +63,4 @@ It is possible for a single boosted healer-creep to outheal all six towers. A we
 
 ![rampart defense](https://github.com/bonzaiferroni/screepswiki/blob/master/diagrams/d01-rampartDefense.png)
 
-The above room shows one way to structure your walls so that there is a rampart within range of every possible attack position. Dealing with a creep attacking underneath one of those ramparts as well as the tower damage will take a very creative attacker. 
+The above room shows one way to structure your walls so that there is a rampart within range of every possible attack position. Dealing with a creep attacking on top of one of those ramparts as well as the tower damage will take a very creative attacker. 
