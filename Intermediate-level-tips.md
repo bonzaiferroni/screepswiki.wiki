@@ -2,6 +2,8 @@
 
 So you've gotten to GCL3+ and you are wondering how to best prepare for the challenges that come with the next stage of the game. Look no further.
 
+_This page can be edited by anyone with a github account. If you have something to share that falls within the scope of this topic, please do!_
+
 ## Contents
 
 * [Minerals, and why you'll never have enough](#minerals-and-why-youll-never-have-enough)
