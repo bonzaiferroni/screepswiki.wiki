@@ -6,6 +6,7 @@ _Please `FIND_SEAT` and wait for your name to be called_
 * [Common ailments](#common-ailments) - Common sources of CPU issues
 * [Self-diagnosis](#self-diagnosis) - Questions to ask yourself before a group-diagnosis
 * [How to ask for help](#how-to-ask-for-help-group-diagnosis) - Key steps to take to improve quality of feedback you receive in channel.
+* [Javascript Performance Links](#javascript-performance-links) - Resources for high performance JS on Node in general.
 
 ## Placebos
 * Caching data retrieved by a `Room.find()` call is an unnecessary task as the function’s base code already performs this optimization on your behalf. Filters will not be cached, but the basic data provided pre-filtration will be cached.
@@ -52,3 +53,8 @@ module.exports.loop = function () {
     pSysMemory._unloadMemory();
 };
 ```
+
+## Javascript Performance Links
+
+* Specific advice on how to get the optimizing compiler active on your functions.
+** https://github.com/petkaantonov/bluebird/wiki/Optimization-killers
