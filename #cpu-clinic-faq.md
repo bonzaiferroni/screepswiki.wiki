@@ -57,4 +57,4 @@ module.exports.loop = function () {
 ## Javascript Performance Links
 
 * Specific advice on how to get the optimizing compiler active on your functions.
-** https://github.com/petkaantonov/bluebird/wiki/Optimization-killers
+ * https://github.com/petkaantonov/bluebird/wiki/Optimization-killers
