@@ -58,3 +58,5 @@ module.exports.loop = function () {
 
 * Specific advice on how to get the optimizing compiler active on your functions.
  * https://github.com/petkaantonov/bluebird/wiki/Optimization-killers
+* ES6 vs ES5 vs TypeScript performance for specific features (see the Node 6.x column).
+ * http://kpdecker.github.io/six-speed/
